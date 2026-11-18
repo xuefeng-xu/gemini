@@ -37,6 +37,11 @@ Use [poster-portrait.tex](poster-portrait.tex), or run `make portrait`
 </a>
 </p>
 
+## Differences from gemini
+
+- Set font size to `\LARGE` for better readability.
+- Tightened spacing to fit more content.
+
 ## Acknowledgement
 
 This project is build on [gemini](https://github.com/anishathalye/gemini).
